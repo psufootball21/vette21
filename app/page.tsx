@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Menu, BookOpen, TrendingUp, DollarSign, Map, Eye, TestTube, BarChart3, SettingsIcon, Home } from "lucide-react"
+import { Menu, BookOpen, TrendingUp, DollarSign, Map, Eye, TestTube, BarChart3, SettingsIcon, Home, Radio } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import HomeDashboard from "@/components/home-dashboard"
@@ -16,6 +16,7 @@ import LiveSurveillance from "@/components/live-surveillance"
 import SessionTracker from "@/components/session-tracker"
 import Settings from "@/components/settings"
 import BlackjackFlashcards from "@/components/blackjack-flashcards"
+import RealtimeIntelligenceAgent from "@/components/realtime-intelligence-agent"
 
 export default function BlackjackPro() {
   const [activeTab, setActiveTab] = useState("home")
@@ -31,6 +32,7 @@ export default function BlackjackPro() {
     { id: "betting", label: "AP Betting Software", icon: DollarSign },
     { id: "database", label: "Casino Database", icon: Map },
     { id: "intelligence", label: "Casino Intelligence", icon: Eye },
+    { id: "realtime-agent", label: "Real-Time Agent", icon: Radio },
     { id: "surveillance", label: "Live Surveillance", icon: Eye },
     { id: "session", label: "Session Tracker", icon: BarChart3 },
     { id: "settings", label: "Settings", icon: SettingsIcon },
@@ -56,6 +58,8 @@ export default function BlackjackPro() {
         return <CasinoDatabase />
       case "intelligence":
         return <CasinoIntelligenceNetwork />
+      case "realtime-agent":
+        return <RealtimeIntelligenceAgent />
       case "surveillance":
         return <LiveSurveillance />
       case "session":
