@@ -1,9 +1,9 @@
-import NevadaCasinoFinder from "../components/nevada-casino-finder"
+import { BlackjackGame } from "@/components/blackjack-game"
 
 export default function Page() {
   return (
     <main>
-      <NevadaCasinoFinder />
+      <BlackjackGame />
     </main>
   )
 }
